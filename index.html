@@ -1,0 +1,570 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Детский массаж в Ростове-на-Дону — Елена</title>
+<meta name="description" content="Детский массаж в Ростове-на-Дону. Елена — медицинское образование и около 20 лет опыта. Запись на массаж и консультацию.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #faf7f1;
+    color: #40382f;
+    line-height: 1.6;
+}
+
+header {
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fffdf9;
+    border-bottom: 1px solid #e9dfd0;
+}
+
+.logo {
+    font-size: 25px;
+    color: #9a7846;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #554b40;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.hero {
+    min-height: 570px;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    background:
+      linear-gradient(90deg, rgba(250,247,241,.96), rgba(250,247,241,.65)),
+      url("portrait.jpg") center 35% / cover no-repeat;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.eyebrow {
+    color: #a48250;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(36px, 6vw, 60px);
+    line-height: 1.15;
+    font-weight: normal;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #6e6255;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #a88651;
+    color: white;
+    padding: 15px 27px;
+    text-decoration: none;
+    border-radius: 3px;
+    transition: .2s;
+}
+
+.btn:hover {
+    background: #85653b;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-label {
+    text-align: center;
+    color: #a88651;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #8b8176;
+    margin-bottom: 40px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.service {
+    background: #fffdf9;
+    border: 1px solid #eee4d7;
+    padding: 30px 24px;
+    text-align: center;
+}
+
+.symbol {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.service h3 {
+    color: #947344;
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.service p {
+    color: #81766b;
+}
+
+.gallery-section {
+    background: #f3eee6;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: center;
+    background: #eee9e1;
+    cursor: pointer;
+    transition: transform .25s;
+}
+
+.gallery img:hover {
+    transform: scale(1.02);
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.about img {
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    object-position: center;
+    background: transparent;
+    border: none;
+    display: block;
+}
+
+.about h2 {
+    text-align: left;
+}
+
+.about p {
+    color: #75695d;
+    margin-bottom: 15px;
+}
+
+/* Форма записи */
+
+.contact {
+    text-align: center;
+    background: #eee6da;
+}
+
+.contact p {
+    color: #75695d;
+    margin: 15px 0 25px;
+}
+
+.booking-form {
+    max-width: 550px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+.booking-form label {
+    color: #75695d;
+    font-size: 14px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #d9cbb8;
+    background: #fffdf9;
+    color: #40382f;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.booking-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.booking-form button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-family: Georgia, serif;
+}
+
+.form-note {
+    text-align: center;
+    font-size: 13px;
+    color: #8b8176;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #9a8e80;
+    font-size: 13px;
+}
+
+/* Увеличение фотографий */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0,0,0,.94);
+    justify-content: center;
+    align-items: center;
+    padding: 45px 20px;
+}
+
+.lightbox img {
+    max-width: 90vw;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    color: white;
+    font-size: 42px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 470px;
+        padding: 55px 7%;
+        background-position: center;
+    }
+
+    h1 {
+        font-size: 39px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    h2 {
+        font-size: 29px;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery img {
+        height: 180px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ЕЛЕНА</div>
+    <nav>
+        <a href="#about">Обо мне</a>
+        <a href="#services">Услуги</a>
+        <a href="#gallery">Фотографии</a>
+        <a href="#contact">Запись</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">Детский массаж • Ростов-на-Дону</div>
+        <h1>Забота и внимание к каждому малышу</h1>
+        <p>Детский массаж с индивидуальным подходом. Медицинское образование и около 20 лет опыта.</p>
+        <a class="btn" href="#contact">Записаться на массаж</a>
+    </div>
+</section>
+
+<section id="services">
+    <div class="section-label">МОЯ РАБОТА</div>
+    <h2>Услуги</h2>
+    <p class="subtitle">Внимание, забота и индивидуальный подход</p>
+
+    <div class="services">
+        <div class="service">
+            <div class="symbol">✧</div>
+            <h3>Детский массаж</h3>
+            <p>Индивидуальный подход с учётом возраста и особенностей ребёнка.</p>
+        </div>
+
+        <div class="service">
+            <div class="symbol">♡</div>
+            <h3>Гимнастика</h3>
+            <p>Мягкие упражнения и движения для малышей.</p>
+        </div>
+
+        <div class="service">
+            <div class="symbol">✿</div>
+            <h3>Забота о малыше</h3>
+            <p>Внимание к потребностям и комфорту каждого ребёнка.</p>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-section" id="gallery">
+    <div class="section-label">НАШИ МОМЕНТЫ</div>
+    <h2>Фотогалерея</h2>
+    <p class="subtitle">Моменты работы, заботы и внимания.</p>
+
+    <div class="gallery">
+        <img src="massage.jpg" alt="Детский массаж">
+        <img src="gymnastics.jpg" alt="Занятия с малышом">
+        <img src="care.jpg" alt="Забота о малыше">
+        <img src="specialist.jpg" alt="Специалист с ребёнком">
+        <img src="family.jpg" alt="Родители и малыш">
+        <img src="lena_photo_1.jpg" alt="Детский массаж">
+        <img src="lena_photo_2.jpg" alt="Елена с малышом">
+        <img src="lena_photo_3.jpg" alt="Занятия с ребёнком">
+        <img src="lena_photo_4.jpg" alt="Елена с малышом">
+        <img src="portrait.jpg" alt="Елена">
+    </div>
+</section>
+
+<section id="about">
+    <div class="about">
+        <img src="portrait.jpg" alt="Елена — специалист по детскому массажу">
+
+        <div>
+            <div class="section-label">ЗНАКОМСТВО</div>
+            <h2>Обо мне</h2>
+            <p>Меня зовут Елена. Я специалист с медицинским образованием и опытом работы около 20 лет.</p>
+            <p>В своей работе уделяю внимание индивидуальным особенностям каждого малыша, спокойной атмосфере и комфорту ребёнка.</p>
+            <p>Приём и выезд на дом — по предварительной договорённости.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="section-label">ОНЛАЙН-ЗАПИСЬ</div>
+    <h2>Запишитесь на приём</h2>
+    <p>Заполните форму, выберите удобную дату и отправьте заявку Елене в WhatsApp.</p>
+
+    <form class="booking-form" id="booking-form">
+        <label for="client-name">Ваше имя</label>
+        <input type="text" id="client-name" placeholder="Введите имя" required>
+
+        <label for="client-phone">Ваш номер телефона</label>
+        <input type="tel" id="client-phone" placeholder="+7..." required>
+
+        <label for="booking-date">Желаемая дата</label>
+        <input type="date" id="booking-date" required>
+
+        <label for="service-type">Выберите услугу</label>
+        <select id="service-type" required>
+            <option value="">Выберите услугу</option>
+            <option value="Детский массаж">Детский массаж</option>
+            <option value="Гимнастика">Гимнастика</option>
+            <option value="Консультация">Консультация</option>
+            <option value="Другое">Другое</option>
+        </select>
+
+        <label for="booking-details">Дополнительная информация</label>
+        <textarea id="booking-details"
+            placeholder="Возраст малыша, удобное время и ваши пожелания..."
+            required></textarea>
+
+        <button class="btn" type="submit">
+            Отправить заявку в WhatsApp
+        </button>
+
+        <div class="form-note">
+            После нажатия откроется WhatsApp с готовым сообщением.
+            Отправка произойдёт после вашего подтверждения в WhatsApp.
+        </div>
+    </form>
+</section>
+
+<footer>
+    © 2026 Забота о малыше. Все права защищены.
+</footer>
+
+<div class="lightbox" id="lightbox">
+    <span class="lightbox-close" id="lightbox-close">&times;</span>
+    <img id="lightbox-image" src="" alt="Увеличенная фотография">
+</div>
+
+<script>
+// Запись через WhatsApp Елены
+
+const bookingForm = document.getElementById("booking-form");
+const dateInput = document.getElementById("booking-date");
+
+// Не разрешаем выбирать прошедшую дату
+const now = new Date();
+const today = new Date(
+    now.getTime() - now.getTimezoneOffset() * 60000
+).toISOString().split("T")[0];
+
+dateInput.min = today;
+
+bookingForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("client-name").value.trim();
+    const phone = document.getElementById("client-phone").value.trim();
+    const date = dateInput.value;
+    const service = document.getElementById("service-type").value;
+    const details = document.getElementById("booking-details").value.trim();
+
+    if (!name || !phone || !date || !service || !details) {
+        alert("Пожалуйста, заполните все поля.");
+        return;
+    }
+
+    const message = [
+        "Здравствуйте, Елена! Хочу записаться на приём.",
+        "",
+        "Имя: " + name,
+        "Телефон: " + phone,
+        "Желаемая дата: " + date,
+        "Услуга: " + service,
+        "Дополнительно: " + details
+    ].join("\n");
+
+    const whatsappUrl =
+        "https://wa.me/79287550750?text=" +
+        encodeURIComponent(message);
+
+    window.location.href = whatsappUrl;
+});
+
+// Увеличение фотографий
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightbox-image");
+const closeButton = document.getElementById("lightbox-close");
+
+document.querySelectorAll(".gallery img").forEach(function(img) {
+    img.addEventListener("click", function() {
+        lightboxImage.src = img.src;
+        lightbox.style.display = "flex";
+    });
+});
+
+closeButton.addEventListener("click", function() {
+    lightbox.style.display = "none";
+});
+
+lightbox.addEventListener("click", function(event) {
+    if (event.target === lightbox) {
+        lightbox.style.display = "none";
+    }
+});
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        lightbox.style.display = "none";
+    }
+});
+</script>
+
+</body>
+</html>
