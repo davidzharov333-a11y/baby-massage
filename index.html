@@ -2,363 +2,360 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta name="yandex-verification" content="4a7dd7c81ca73554" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Детский массаж в Ростове-на-Дону — Елена</title>
-<meta name="description" content="Детский массаж в Ростове-на-Дону. Елена — медицинское образование и более 20 лет опыта. Запись на массаж и консультацию.">
+
+<meta name="description" content="Детский массаж и гимнастика в Ростове-на-Дону. Елена — специалист с медицинским образованием и опытом работы более 20 лет.">
+
+<meta name="yandex-verification" content="4a7dd7c81ca73554">
 
 <style>
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 body {
-    font-family: Georgia, serif;
-    background: #faf7f1;
-    color: #40382f;
-    line-height: 1.6;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #f7f3ed;
+  color: #39352f;
+  line-height: 1.7;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
 }
 
 header {
-    padding: 22px 7%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: #fffdf9;
-    border-bottom: 1px solid #e9dfd0;
+  padding: 24px 0;
+  border-bottom: 1px solid #e7dfd3;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
 }
 
 .logo {
-    font-size: 25px;
-    color: #9a7846;
-    letter-spacing: 2px;
+  font-size: 25px;
+  letter-spacing: 4px;
+  color: #a4814d;
 }
 
 nav {
-    display: flex;
-    gap: 25px;
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  font-size: 14px;
 }
 
-nav a {
-    color: #554b40;
-    text-decoration: none;
-    font-size: 15px;
+nav a:hover {
+  color: #a4814d;
 }
 
 .hero {
-    min-height: 570px;
-    padding: 70px 8%;
-    display: flex;
-    align-items: center;
-    background:
-      linear-gradient(90deg, rgba(250,247,241,.96), rgba(250,247,241,.65)),
-      url("portrait.jpg") center 35% / cover no-repeat;
+  padding: 85px 0;
 }
 
-.hero-content {
-    max-width: 620px;
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 60px;
+  align-items: center;
 }
 
 .eyebrow {
-    color: #a48250;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    font-size: 12px;
-    margin-bottom: 20px;
+  color: #a4814d;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-bottom: 18px;
 }
 
 h1 {
-    font-size: clamp(36px, 6vw, 60px);
-    line-height: 1.15;
-    font-weight: normal;
-    margin-bottom: 22px;
+  font-size: clamp(38px, 5vw, 62px);
+  font-weight: normal;
+  line-height: 1.15;
+  margin-bottom: 25px;
 }
 
 .hero p {
-    font-size: 18px;
-    color: #6e6255;
-    margin-bottom: 30px;
+  color: #777066;
+  font-size: 17px;
+  margin-bottom: 30px;
 }
 
-.btn {
-    display: inline-block;
-    background: #a88651;
-    color: white;
-    padding: 15px 27px;
-    text-decoration: none;
-    border-radius: 3px;
-    transition: .2s;
+.hero-image {
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
 }
 
-.btn:hover {
-    background: #85653b;
+.button {
+  display: inline-block;
+  background: #a4814d;
+  color: white;
+  padding: 14px 27px;
+  border: 1px solid #a4814d;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: transparent;
+  color: #a4814d;
 }
 
 section {
-    padding: 75px 8%;
+  padding: 85px 0;
 }
 
-.section-label {
-    text-align: center;
-    color: #a88651;
-    font-size: 12px;
-    letter-spacing: 3px;
-    margin-bottom: 12px;
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
 }
 
-h2 {
-    text-align: center;
-    font-size: 36px;
-    font-weight: normal;
-    margin-bottom: 18px;
+.section-heading h2,
+.about-text h2,
+.contact-info h2 {
+  font-size: 40px;
+  font-weight: normal;
+  margin-bottom: 15px;
 }
 
-.subtitle {
-    text-align: center;
-    color: #8b8176;
-    margin-bottom: 40px;
-}
-
-.services {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-    max-width: 1100px;
-    margin: auto;
-}
-
-.service {
-    background: #fffdf9;
-    border: 1px solid #eee4d7;
-    padding: 30px 24px;
-    text-align: center;
-}
-
-.symbol {
-    font-size: 30px;
-    margin-bottom: 12px;
-}
-
-.service h3 {
-    color: #947344;
-    font-size: 21px;
-    font-weight: normal;
-    margin-bottom: 10px;
-}
-
-.service p {
-    color: #81766b;
-}
-
-.gallery-section {
-    background: #f3eee6;
-}
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    max-width: 1200px;
-    margin: auto;
-}
-
-.gallery img {
-    width: 100%;
-    height: 280px;
-    object-fit: cover;
-    object-position: center;
-    background: #eee9e1;
-    cursor: pointer;
-    transition: transform .25s;
-}
-
-.gallery img:hover {
-    transform: scale(1.02);
+.section-heading p {
+  color: #81796e;
 }
 
 .about {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 45px;
-    align-items: center;
-    max-width: 1100px;
-    margin: auto;
+  background: #eee7dc;
 }
 
-.about img {
-    width: 100%;
-    max-height: 480px;
-    object-fit: cover;
-    object-position: center;
-    background: transparent;
-    border: none;
-    display: block;
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1fr;
+  gap: 60px;
+  align-items: center;
 }
 
-.about h2 {
-    text-align: left;
+.about-image {
+  width: 100%;
+  height: 490px;
+  object-fit: cover;
 }
 
-.about p {
-    color: #75695d;
-    margin-bottom: 15px;
+.about-text p {
+  color: #70695f;
+  margin-bottom: 18px;
 }
 
-/* Форма записи */
-
-.contact {
-    text-align: center;
-    background: #eee6da;
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
 }
 
-.contact p {
-    color: #75695d;
-    margin: 15px 0 25px;
+.service {
+  background: #fffdfa;
+  padding: 18px;
+  border: 1px solid #e9e0d4;
 }
 
-.booking-form {
-    max-width: 550px;
-    margin: 30px auto 0;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    text-align: left;
+.service img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  margin-bottom: 18px;
 }
 
-.booking-form label {
-    color: #75695d;
-    font-size: 14px;
+.service h3 {
+  font-size: 22px;
+  font-weight: normal;
+  margin-bottom: 10px;
 }
 
-.booking-form input,
-.booking-form select,
-.booking-form textarea {
-    width: 100%;
-    padding: 15px;
-    border: 1px solid #d9cbb8;
-    background: #fffdf9;
-    color: #40382f;
-    font-family: Georgia, serif;
-    font-size: 16px;
-    border-radius: 4px;
+.service p {
+  color: #81796e;
+  font-size: 14px;
 }
 
-.booking-form textarea {
-    min-height: 120px;
-    resize: vertical;
+.experience {
+  background: #a4814d;
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
 }
 
-.booking-form button {
-    width: 100%;
-    border: none;
-    cursor: pointer;
-    font-size: 15px;
-    font-family: Georgia, serif;
+.experience h2 {
+  font-size: 38px;
+  font-weight: normal;
+  margin-bottom: 10px;
 }
 
-.form-note {
-    text-align: center;
-    font-size: 13px;
-    color: #8b8176;
+.gallery {
+  background: #eee7dc;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gallery-grid img:hover {
+  opacity: 0.85;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+}
+
+.contact-info p {
+  color: #777066;
+  margin-bottom: 15px;
+}
+
+.contact-form {
+  background: #fffdfa;
+  border: 1px solid #e9e0d4;
+  padding: 30px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd3c6;
+  background: white;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
 }
 
 footer {
-    text-align: center;
-    padding: 25px;
-    color: #9a8e80;
-    font-size: 13px;
+  padding: 30px 0;
+  text-align: center;
+  color: #887f73;
+  border-top: 1px solid #e8dfd2;
+  font-size: 13px;
 }
 
-/* Увеличение фотографий */
-
 .lightbox {
-    display: none;
-    position: fixed;
-    z-index: 9999;
-    inset: 0;
-    background: rgba(0,0,0,.94);
-    justify-content: center;
-    align-items: center;
-    padding: 45px 20px;
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(20,18,15,0.93);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.lightbox.active {
+  display: flex;
 }
 
 .lightbox img {
-    max-width: 90vw;
-    max-height: 90vh;
-    width: auto;
-    height: auto;
-    object-fit: contain;
+  max-width: 90%;
+  max-height: 85vh;
+  object-fit: contain;
 }
 
 .lightbox-close {
-    position: absolute;
-    top: 15px;
-    right: 25px;
-    color: white;
-    font-size: 42px;
-    cursor: pointer;
-    line-height: 1;
+  position: absolute;
+  right: 30px;
+  top: 15px;
+  color: white;
+  font-size: 40px;
+  border: none;
+  background: none;
+  cursor: pointer;
 }
 
-@media (max-width: 700px) {
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
+@media(max-width: 800px) {
+  .header-inner {
+    flex-direction: column;
+  }
 
-    nav {
-        gap: 14px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
+  nav {
+    justify-content: center;
+    gap: 15px;
+  }
 
-    nav a {
-        font-size: 13px;
-    }
+  .hero-grid,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
 
-    .hero {
-        min-height: 470px;
-        padding: 55px 7%;
-        background-position: center;
-    }
+  .services-grid,
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 
-    h1 {
-        font-size: 39px;
-    }
+  .hero-image {
+    height: 430px;
+  }
+}
 
-    section {
-        padding: 55px 6%;
-    }
+@media(max-width: 520px) {
+  section {
+    padding: 60px 0;
+  }
 
-    h2 {
-        font-size: 29px;
-    }
+  .services-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
 
-    .services {
-        grid-template-columns: 1fr;
-    }
+  .gallery-grid img {
+    height: 340px;
+  }
 
-    .gallery {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 10px;
-    }
-
-    .gallery img {
-        height: 180px;
-    }
-
-    .about {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
+  .section-heading h2,
+  .about-text h2,
+  .contact-info h2 {
+    font-size: 32px;
+  }
 }
 </style>
 </head>
@@ -366,204 +363,255 @@ footer {
 <body>
 
 <header>
-    <div class="logo">ЕЛЕНА</div>
+  <div class="container header-inner">
+    <a href="#" class="logo">ЕЛЕНА</a>
+
     <nav>
-        <a href="#about">Обо мне</a>
-        <a href="#services">Услуги</a>
-        <a href="#gallery">Фотографии</a>
-        <a href="#contact">Запись</a>
+      <a href="#about">Обо мне</a>
+      <a href="#services">Услуги</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#contact">Запись</a>
     </nav>
+  </div>
 </header>
 
+<main>
+
 <section class="hero">
-    <div class="hero-content">
-        <div class="eyebrow">Детский массаж • Ростов-на-Дону</div>
-        <h1>Забота и внимание к каждому малышу</h1>
-        <p>Детский массаж с индивидуальным подходом. Медицинское образование и более 20 лет опыта.</p>
-        <a class="btn" href="#contact">Записаться на массаж</a>
+  <div class="container hero-grid">
+
+    <div>
+      <div class="eyebrow">Детский массаж · Ростов-на-Дону</div>
+
+      <h1>Забота о здоровье и развитии ребёнка</h1>
+
+      <p>
+        Профессиональный детский массаж, гимнастика
+        и индивидуальный подход к каждому малышу.
+        Спокойная атмосфера и забота о комфорте ребёнка.
+      </p>
+
+      <a href="#contact" class="button">Записаться на приём</a>
     </div>
+
+    <img class="hero-image"
+         src="portrait.jpg"
+         alt="Елена — специалист по детскому массажу">
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+
+    <img class="about-image"
+         src="specialist.jpg"
+         alt="Работа специалиста">
+
+    <div class="about-text">
+      <div class="eyebrow">Знакомство</div>
+
+      <h2>Обо мне</h2>
+
+      <p>
+        Меня зовут Елена. Я специалист с медицинским
+        образованием и опытом работы более 20 лет.
+      </p>
+
+      <p>
+        В своей работе уделяю большое внимание
+        индивидуальным особенностям каждого малыша,
+        спокойной атмосфере и комфорту ребёнка.
+      </p>
+
+      <p>
+        Приезд и выезд на дом — по предварительной договорённости.
+      </p>
+
+      <a href="#contact" class="button">Связаться со мной</a>
+    </div>
+
+  </div>
 </section>
 
 <section id="services">
-    <div class="section-label">МОЯ РАБОТА</div>
-    <h2>Услуги</h2>
-    <p class="subtitle">Внимание, забота и индивидуальный подход</p>
+  <div class="container">
 
-    <div class="services">
-        <div class="service">
-            <div class="symbol">✧</div>
-            <h3>Детский массаж</h3>
-            <p>Индивидуальный подход с учётом возраста и особенностей ребёнка.</p>
-        </div>
-
-        <div class="service">
-            <div class="symbol">♡</div>
-            <h3>Гимнастика</h3>
-            <p>Мягкие упражнения и движения для малышей.</p>
-        </div>
-
-        <div class="service">
-            <div class="symbol">✿</div>
-            <h3>Забота о малыше</h3>
-            <p>Внимание к потребностям и комфорту каждого ребёнка.</p>
-        </div>
+    <div class="section-heading">
+      <div class="eyebrow">Моя работа</div>
+      <h2>Услуги</h2>
+      <p>Индивидуальный подход к каждому ребёнку</p>
     </div>
-</section>
 
-<section class="gallery-section" id="gallery">
-    <div class="section-label">НАШИ МОМЕНТЫ</div>
-    <h2>Фотогалерея</h2>
-    <p class="subtitle">Моменты работы, заботы и внимания.</p>
+    <div class="services-grid">
 
-    <div class="gallery">
+      <article class="service">
         <img src="massage.jpg" alt="Детский массаж">
-        <img src="gymnastics.jpg" alt="Занятия с малышом">
-        <img src="care.jpg" alt="Забота о малыше">
-        <img src="specialist.jpg" alt="Специалист с ребёнком">
-        <img src="family.jpg" alt="Родители и малыш">
-        <img src="lena_photo_1.jpg" alt="Детский массаж">
-        <img src="lena_photo_2.jpg" alt="Елена с малышом">
-        <img src="lena_photo_3.jpg" alt="Занятия с ребёнком">
-        <img src="lena_photo_4.jpg" alt="Елена с малышом">
-        <img src="portrait.jpg" alt="Елена">
+        <h3>Детский массаж</h3>
+        <p>Индивидуальные сеансы с учётом возраста и особенностей ребёнка.</p>
+      </article>
+
+      <article class="service">
+        <img src="gymnastics.jpg" alt="Детская гимнастика">
+        <h3>Гимнастика</h3>
+        <p>Занятия с учётом возраста и возможностей малыша.</p>
+      </article>
+
+      <article class="service">
+        <img src="care.jpg" alt="Уход за ребёнком">
+        <h3>Забота и уход</h3>
+        <p>Внимательное отношение к комфорту и потребностям ребёнка.</p>
+      </article>
+
     </div>
+  </div>
 </section>
 
-<section id="about">
-    <div class="about">
-        <img src="portrait.jpg" alt="Елена — специалист по детскому массажу">
-
-        <div>
-            <div class="section-label">ЗНАКОМСТВО</div>
-            <h2>Обо мне</h2>
-            <p>Меня зовут Елена. Я специалист с медицинским образованием и опытом работы около 20 лет.</p>
-            <p>В своей работе уделяю внимание индивидуальным особенностям каждого малыша, спокойной атмосфере и комфорту ребёнка.</p>
-            <p>Приём и выезд на дом — по предварительной договорённости.</p>
-        </div>
-    </div>
+<section class="experience">
+  <h2>Более 20 лет опыта работы</h2>
+  <p>Профессионализм, внимание и забота о каждом малыше</p>
 </section>
 
-<section class="contact" id="contact">
-    <div class="section-label">ОНЛАЙН-ЗАПИСЬ</div>
-    <h2>Запишитесь на приём</h2>
-    <p>Заполните форму, выберите удобную дату и отправьте заявку Елене в WhatsApp.</p>
+<section class="gallery" id="gallery">
+  <div class="container">
 
-    <form class="booking-form" id="booking-form">
-        <label for="client-name">Ваше имя</label>
-        <input type="text" id="client-name" placeholder="Введите имя" required>
+    <div class="section-heading">
+      <div class="eyebrow">Фотографии</div>
+      <h2>Галерея</h2>
+      <p>Знакомство с моей работой</p>
+    </div>
 
-        <label for="client-phone">Ваш номер телефона</label>
-        <input type="tel" id="client-phone" placeholder="+7..." required>
+    <div class="gallery-grid">
+      <img src="lena_photo_1.jpg" alt="Фотография Елены 1">
+      <img src="lena_photo_2.jpg" alt="Фотография Елены 2">
+      <img src="lena_photo_3.jpg" alt="Фотография Елены 3">
+      <img src="lena_photo_3_enhanced.jpg" alt="Фотография Елены 4">
+      <img src="lena_photo_4.jpg" alt="Фотография Елены 5">
+      <img src="family.jpg" alt="Работа с семьёй">
+    </div>
 
-        <label for="booking-date">Желаемая дата</label>
-        <input type="date" id="booking-date" required>
+  </div>
+</section>
 
-        <label for="service-type">Выберите услугу</label>
-        <select id="service-type" required>
-            <option value="">Выберите услугу</option>
-            <option value="Детский массаж">Детский массаж</option>
-            <option value="Гимнастика">Гимнастика</option>
-            <option value="Консультация">Консультация</option>
-            <option value="Другое">Другое</option>
-        </select>
+<section id="contact">
+  <div class="container contact-grid">
 
-        <label for="booking-details">Дополнительная информация</label>
-        <textarea id="booking-details"
-            placeholder="Возраст малыша, удобное время и ваши пожелания..."
-            required></textarea>
+    <div class="contact-info">
+      <div class="eyebrow">Связаться</div>
+      <h2>Запись на приём</h2>
 
-        <button class="btn" type="submit">
-            Отправить заявку в WhatsApp
-        </button>
+      <p>
+        Заполните форму, и сообщение откроется
+        в WhatsApp для отправки.
+      </p>
 
-        <div class="form-note">
-            После нажатия откроется WhatsApp с готовым сообщением.
-            Отправка произойдёт после вашего подтверждения в WhatsApp.
-        </div>
+      <p><strong>Специалист:</strong> Елена</p>
+      <p><strong>Город:</strong> Ростов-на-Дону</p>
+      <p><strong>Телефон:</strong> +7 928 755 0750</p>
+
+      <a class="button"
+         href="https://wa.me/79287550750"
+         target="_blank"
+         rel="noopener">
+        Написать в WhatsApp
+      </a>
+    </div>
+
+    <form class="contact-form" id="bookingForm">
+
+      <input type="text" id="name"
+             placeholder="Ваше имя" required>
+
+      <input type="tel" id="phone"
+             placeholder="Ваш номер телефона" required>
+
+      <input type="date" id="date">
+
+      <select id="service" required>
+        <option value="">Выберите услугу</option>
+        <option value="Детский массаж">Детский массаж</option>
+        <option value="Гимнастика">Гимнастика</option>
+        <option value="Забота и уход">Забота и уход</option>
+        <option value="Консультация">Консультация</option>
+        <option value="Другое">Другое</option>
+      </select>
+
+      <textarea id="details"
+                placeholder="Дополнительная информация"></textarea>
+
+      <button class="button" type="submit">
+        Отправить заявку через WhatsApp
+      </button>
+
     </form>
+
+  </div>
 </section>
+
+</main>
 
 <footer>
-    © 2026 Забота о малыше. Все права защищены.
+  <div class="container">
+    © 2026 Елена — Детский массаж в Ростове-на-Дону
+  </div>
 </footer>
 
 <div class="lightbox" id="lightbox">
-    <span class="lightbox-close" id="lightbox-close">&times;</span>
-    <img id="lightbox-image" src="" alt="Увеличенная фотография">
+  <button class="lightbox-close" id="lightboxClose"
+          aria-label="Закрыть">×</button>
+  <img src="" alt="Увеличенная фотография" id="lightboxImage">
 </div>
 
 <script>
-// Запись через WhatsApp Елены
-
-const bookingForm = document.getElementById("booking-form");
-const dateInput = document.getElementById("booking-date");
-
-// Не разрешаем выбирать прошедшую дату
-const now = new Date();
-const today = new Date(
-    now.getTime() - now.getTimezoneOffset() * 60000
-).toISOString().split("T")[0];
-
-dateInput.min = today;
+const bookingForm = document.getElementById("bookingForm");
 
 bookingForm.addEventListener("submit", function(event) {
-    event.preventDefault();
+  event.preventDefault();
 
-    const name = document.getElementById("client-name").value.trim();
-    const phone = document.getElementById("client-phone").value.trim();
-    const date = dateInput.value;
-    const service = document.getElementById("service-type").value;
-    const details = document.getElementById("booking-details").value.trim();
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const date = document.getElementById("date").value;
+  const service = document.getElementById("service").value;
+  const details = document.getElementById("details").value.trim();
 
-    if (!name || !phone || !date || !service || !details) {
-        alert("Пожалуйста, заполните все поля.");
-        return;
-    }
+  const message =
+    "Здравствуйте! Хочу записаться на приём.\n\n" +
+    "Имя: " + name + "\n" +
+    "Телефон: " + phone + "\n" +
+    "Желаемая дата: " + (date || "Не указана") + "\n" +
+    "Услуга: " + service + "\n" +
+    "Дополнительно: " + (details || "Нет");
 
-    const message = [
-        "Здравствуйте, Елена! Хочу записаться на приём.",
-        "",
-        "Имя: " + name,
-        "Телефон: " + phone,
-        "Желаемая дата: " + date,
-        "Услуга: " + service,
-        "Дополнительно: " + details
-    ].join("\n");
+  const url = "https://wa.me/79287550750?text=" +
+              encodeURIComponent(message);
 
-    const whatsappUrl =
-        "https://wa.me/79287550750?text=" +
-        encodeURIComponent(message);
-
-    window.location.href = whatsappUrl;
+  window.open(url, "_blank");
 });
 
-// Увеличение фотографий
-
+const galleryImages = document.querySelectorAll(".gallery-grid img");
 const lightbox = document.getElementById("lightbox");
-const lightboxImage = document.getElementById("lightbox-image");
-const closeButton = document.getElementById("lightbox-close");
+const lightboxImage = document.getElementById("lightboxImage");
 
-document.querySelectorAll(".gallery img").forEach(function(img) {
-    img.addEventListener("click", function() {
-        lightboxImage.src = img.src;
-        lightbox.style.display = "flex";
-    });
+galleryImages.forEach(function(img) {
+  img.addEventListener("click", function() {
+    lightboxImage.src = img.src;
+    lightbox.classList.add("active");
+  });
 });
 
-closeButton.addEventListener("click", function() {
-    lightbox.style.display = "none";
+document.getElementById("lightboxClose").addEventListener("click", function() {
+  lightbox.classList.remove("active");
 });
 
 lightbox.addEventListener("click", function(event) {
-    if (event.target === lightbox) {
-        lightbox.style.display = "none";
-    }
+  if (event.target === lightbox) {
+    lightbox.classList.remove("active");
+  }
 });
 
 document.addEventListener("keydown", function(event) {
-    if (event.key === "Escape") {
-        lightbox.style.display = "none";
-    }
+  if (event.key === "Escape") {
+    lightbox.classList.remove("active");
+  }
 });
 </script>
 
